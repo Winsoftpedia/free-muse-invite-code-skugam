@@ -4,7 +4,7 @@
 
 ## The short version
 
-- **Invite code: SKUGAM** (17 uses left when I last checked)
+- **Invite code: SKUGAM** (9 uses left when I last checked)
 - Join at https://muse.ai/join
 - Redeem in Settings **within 48 hours of joining** — after that, the option disappears for good
 - We both get **1 billion Muse tokens**
